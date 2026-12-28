@@ -5,14 +5,13 @@ public class DynamicArray {
     private int size;
     private int capacity;
 
-    // 1. Initialization
+ 
     public DynamicArray(int capacity) {
         this.capacity = capacity;
         this.size = 0;
         this.array = new int[capacity];
     }
 
-    // 2. Resize
     private void resize() {
         capacity = capacity * 2;
 
@@ -24,8 +23,6 @@ public class DynamicArray {
 
         array = newArray;
     }
-
-    // 3. Append
     public void append(int value) {
         if (size == capacity) {
             resize();
@@ -35,7 +32,6 @@ public class DynamicArray {
         size++;
     }
 
-    // 4. Get
     public int get(int index) {
         if (index < 0 || index >= size) {
             throw new IndexOutOfBoundsException("Invalid index");
@@ -44,7 +40,6 @@ public class DynamicArray {
         return array[index];
     }
 
-    // Testing
     public static void main(String[] args) {
 
         DynamicArray arr = new DynamicArray(2);
