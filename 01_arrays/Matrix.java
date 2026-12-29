@@ -5,7 +5,7 @@ public class Matrix {
     private int rows;
     private int columns;
 
-    // 1. Initialization
+
     public Matrix(int rows, int columns) {
         this.rows = rows;
         this.columns = columns;
@@ -13,17 +13,15 @@ public class Matrix {
         matrix = new int[rows][columns];
     }
 
-    // 2. Insert / Update element
     public void set(int row, int column, int value) {
         matrix[row][column] = value;
     }
 
-    // 3. Get element
     public int get(int row, int column) {
         return matrix[row][column];
     }
 
-    // 4. Display matrix
+
     public void display() {
         for (int i = 0; i < rows; i++) {
 
@@ -34,8 +32,6 @@ public class Matrix {
             System.out.println();
         }
     }
-
-    // 5. Transpose matrix
     public void transpose() {
 
         int[][] result = new int[columns][rows];
@@ -52,8 +48,6 @@ public class Matrix {
         rows = columns;
         columns = temp;
     }
-
-    // Testing
     public static void main(String[] args) {
 
         Matrix m = new Matrix(2, 3);
